@@ -2,10 +2,12 @@
 
 | Entry               | Keywords                                                                                                              |
 | ---------------     | ----------------------------------------------------------------------------------------------------------------- |
-| [April][2026-04]    | slot-range-index                                                                                                  |
+| [May][2026-05]      |                                                                                                                   |
+| [April][2026-04]    | slot-range-index, benchmarks                                                                                      |
 | [March][2026-03]    | quantity-as-strings                                                                                               |
 | [February][2026-02] | read-only                                                                                                         |
 
+[2026-05]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9005
 [2026-04]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9004
 [2026-03]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9003
 [2026-02]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9002
