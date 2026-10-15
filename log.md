@@ -2,7 +2,8 @@
 
 | Entry               | Keywords                                                                                                              |
 | ---------------     | ----------------------------------------------------------------------------------------------------------------- |
-| [September][2026-09]|                                                                                                                   |
+| [October][2026-10]  |                                                                                                                   |
+| [September][2026-09]| test-accept, amaru                                                                                                |
 | [August][2026-08]   | benchmarks, test-accept                                                                                           |
 | [July][2026-07]     | end-to-end tests, release                                                                                         |
 | [June][2026-06]     | failing/flaky end-to-end tests                                                                                    |
@@ -11,6 +12,7 @@
 | [March][2026-03]    | quantity-as-strings                                                                                               |
 | [February][2026-02] | read-only                                                                                                         |
 
+[2026-10]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9010
 [2026-09]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9009
 [2026-08]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9008
 [2026-07]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9007
