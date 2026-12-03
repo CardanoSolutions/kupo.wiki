@@ -2,6 +2,7 @@
 
 | Entry               | Keywords                                                                                                              |
 | ---------------     | ----------------------------------------------------------------------------------------------------------------- |
+| [December][2026-12] | amaru                                                                                                             |
 | [November][2026-11] | amaru                                                                                                             |
 | [October][2026-10]  | amaru                                                                                                             |
 | [September][2026-09]| test-accept, amaru                                                                                                |
@@ -13,6 +14,7 @@
 | [March][2026-03]    | quantity-as-strings                                                                                               |
 | [February][2026-02] | read-only                                                                                                         |
 
+[2026-12]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9012
 [2026-11]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9011
 [2026-10]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9010
 [2026-09]: https://github.com/CardanoSolutions/kupo/wiki/log-::-2026%E2%80%9009
